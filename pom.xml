@@ -67,7 +67,7 @@
      <dependency>
       <groupId>org.xwiki.contrib</groupId>
       <artifactId>xwiki-multipagepdfexport</artifactId>
-      <version>1.1</version>
+      <version>1.2.2</version>
       <scope>runtime</scope>
     </dependency>
   </dependencies>
